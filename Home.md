@@ -2,6 +2,7 @@ Welcome to the Embedded_System_Final wiki!
 ***
 
 ## 프로젝트 정리
+![Index](http://drive.google.com/uc?export=view&id=1y7wsh7vZ3efIu1oSFXcUcoIpCIfAIZwS)
 1. [작품 선정 동기 및 제작 목표](https://github.com/kanyevelvet/Embedded_System_Final/wiki/%EC%9E%91%ED%92%88-%EC%84%A0%EC%A0%95-%EB%8F%99%EA%B8%B0-%EB%B0%8F-%EC%A0%9C%EC%9E%91-%EB%AA%A9%ED%91%9C)
 2. [사전 준비 과정](https://github.com/kanyevelvet/Embedded_System_Final/wiki/%EC%82%AC%EC%A0%84-%EC%A4%80%EB%B9%84-%EA%B3%BC%EC%A0%95)
 3. [제작 과정](https://github.com/kanyevelvet/Embedded_System_Final/wiki/%EC%A0%9C%EC%9E%91-%EA%B3%BC%EC%A0%95)
