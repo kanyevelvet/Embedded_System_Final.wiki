@@ -1,4 +1,4 @@
-Welcome to the Embedded_System_Final wiki!
+# Welcome to the Embedded_System_Final wiki!
 ***
 
 ## 프로젝트 정리
