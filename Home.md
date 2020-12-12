@@ -9,3 +9,10 @@
 04. [동작 영상](https://github.com/kanyevelvet/Embedded_System_Final/wiki/%EB%8F%99%EC%9E%91-%EC%98%81%EC%83%81)
 05. [최종 정리 및 소회](https://github.com/kanyevelvet/Embedded_System_Final/wiki/%EC%B5%9C%EC%A2%85-%EC%A0%95%EB%A6%AC-%EB%B0%8F-%EC%86%8C%ED%9A%8C)
  
+***
+
+## 제작 과정 Detail
+ * [라즈비언 OS 설치]()
+ * [magic mirror 설치]()
+ * [Google Assistant 셋업]() 
+ * [하드웨어 제작]()
